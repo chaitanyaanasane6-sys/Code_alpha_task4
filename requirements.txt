@@ -1,0 +1,19 @@
+# Object Detection and Tracking — requirements
+# Install with:  pip install -r requirements.txt
+
+# Object detection (YOLOv8). Pulls in torch / torchvision automatically.
+ultralytics>=8.1.0
+
+# Computer vision I/O and drawing.
+opencv-python>=4.5.0
+
+# Numerical + scientific helpers used by SORT.
+numpy>=1.21.0
+scipy>=1.7.0
+filterpy>=1.4.5
+
+# Optional but helpful for running on a CPU-only laptop/desktop.
+# torch is installed automatically by `ultralytics`; uncomment a specific
+# build here only if you need a pinned version.
+# torch>=2.0.0
+# torchvision>=0.15.0
